@@ -31,4 +31,12 @@ DSA-Using-C/
 │   ├── Weight_Graph_using_array.c
 │   └── Weighted_Graph_using_Linkes_list.c
 │
+├── Sorting Method/
+│   ├── Selection_Sort.c
+│   ├── Insertion_Sort.c
+│   ├── Bubble_Sort.c
+│   ├── Merge_Sort.c
+│   ├── Quick_Sort.c
+│   └── Heap_Sort.c 
+│
 └── README.md
